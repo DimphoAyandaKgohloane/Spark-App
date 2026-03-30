@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="get_my_spark">Get My Spark!</string>
+    <string name="reset">Reset</string>
+</resources>
